@@ -1,0 +1,52 @@
+﻿> gh-skeleton init <demo> --stack python --name demo --author 'Ada Lovelace' --dry-run
+project=demo  stack=python  license=mit
+[create   ] .editorconfig
+[create   ] .github/ISSUE_TEMPLATE/bug_report.yml
+[create   ] .github/ISSUE_TEMPLATE/config.yml
+[create   ] .github/ISSUE_TEMPLATE/feature_request.yml
+[create   ] .github/PULL_REQUEST_TEMPLATE.md
+[create   ] .github/dependabot.yml
+[create   ] .github/workflows/ci.yml
+[create   ] .gitignore
+[create   ] CODE_OF_CONDUCT.md
+[create   ] CONTRIBUTING.md
+[create   ] LICENSE
+[create   ] README.md
+[create   ] SECURITY.md
+dry run: nothing was written
+
+> gh-skeleton init <demo> --stack python --name demo --author 'Ada Lovelace'
+project=demo  stack=python  license=mit
+[create   ] .editorconfig
+[create   ] .github/ISSUE_TEMPLATE/bug_report.yml
+[create   ] .github/ISSUE_TEMPLATE/config.yml
+[create   ] .github/ISSUE_TEMPLATE/feature_request.yml
+[create   ] .github/PULL_REQUEST_TEMPLATE.md
+[create   ] .github/dependabot.yml
+[create   ] .github/workflows/ci.yml
+[create   ] .gitignore
+[create   ] CODE_OF_CONDUCT.md
+[create   ] CONTRIBUTING.md
+[create   ] LICENSE
+[create   ] README.md
+[create   ] SECURITY.md
+13 file(s) written, 0 skipped
+
+> gh-skeleton check <demo> --stack python
+ok: skeleton complete for stack=python
+
+> tree <demo>
+.editorconfig
+.github\dependabot.yml
+.github\ISSUE_TEMPLATE\bug_report.yml
+.github\ISSUE_TEMPLATE\config.yml
+.github\ISSUE_TEMPLATE\feature_request.yml
+.github\PULL_REQUEST_TEMPLATE.md
+.github\workflows\ci.yml
+.gitignore
+CODE_OF_CONDUCT.md
+CONTRIBUTING.md
+LICENSE
+pyproject.toml
+README.md
+SECURITY.md

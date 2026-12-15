@@ -1,0 +1,15 @@
+name: Feature request
+description: A new capability or behaviour
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem you hit
+      description: Describe the situation, not only the solution you imagined.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What you would like
